@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RDCS CYBER SECURITY OFFICIAL | RED DRAGON</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    background: #050505;
+    color: white;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+.cyber-bg {
+    position: fixed;
+    inset: 0;
+    background:
+    radial-gradient(circle at 20% 30%, rgba(180,0,0,.15), transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(120,0,0,.12), transparent 50%),
+    linear-gradient(180deg,#050505,#0a0000);
+    z-index: -2;
+}
+
+.cyber-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+    linear-gradient(rgba(255,30,30,.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,30,30,.03) 1px,transparent 1px);
+    background-size: 40px 40px;
+}
+
+header {
+    background: rgba(10,0,0,.9);
+    border-bottom: 1px solid #ff1a1a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+}
+
+.nav-container {
+    max-width: 1280px;
+    margin: auto;
+    padding: 14px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-circle {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 3px solid #ff1a1a;
+    background: #1a0000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #ff1a1a;
+    box-shadow: 0 0 15px rgba(255,26,26,.4);
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.brand-name {
+    font-family: 'Orbitron',sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.brand-name span {
+    color: #ff1a1a;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 26px;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff1a1a;
+}
+
+.hero {
+    max-width: 1280px;
+    margin: auto;
+    padding: 80px 25px 70px;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-family: 'Orbitron',sans-serif;
+    font-size: 44px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 span {
+    color: #ff1a1a;
+}
+
+.hero-tagline {
+    font-size: 18px;
+    color: #ccc;
+    margin-bottom: 20px;
+    border-left: 4px solid #ff1a1a;
+    padding-left: 16px;
+}
+
+.hero-desc {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: #ff1a1a;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #cc0000;
+    box-shadow: 0 0 25px rgba(255,26,26,.45);
+}
+
+.hero-photo {
+    height: 390px;
+    background: #111;
+    border: 2px solid #ff1a1a;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(255,26,26,.15);
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+section {
+    padding: 75px 25px;
+}
+
+.container {
+    max-width: 1180px;
+    margin: auto;
+}
+
+.section-title {
+    font-family: 'Orbitron',sans-serif;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: #ff1a1a;
+}
+
+.section-sub {
+    text-align: center;
+    color: #888;
+    margin-bottom: 45px;
+}
+
+.about-box {
+    background: rgba(20,5,5,.7);
+    border: 1px solid #331111;
+    border-left: 5px solid #ff1a1a;
+    padding: 35px;
+    border-radius: 10px;
+    color: #ddd;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 22px;
+}
+
+.service-card {
+    background: #120505;
+    border: 1px solid #2a1515;
+    padding: 28px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    border-color: #ff1a1a;
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    color: #ff1a1a;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #bbb;
+    font-size: 14.5px;
+}
+
+/* TEAM SECTION */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 22px;
+    text-align: center;
+}
+
+.team-card {
+    background: #120505;
+    border: 1px solid #2a1515;
+    padding: 23px 15px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.team-card:hover {
+    border-color: #ff1a1a;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px rgba(255,26,26,.15);
+}
+
+.member-photo {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 3px solid #ff1a1a;
+    margin: 0 auto 15px;
+    background: #1a0a0a;
+    overflow: hidden;
+}
+
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team-card h4 {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.member-info {
+    border-top: 1px solid #391111;
+    padding-top: 10px;
+    text-align: left;
+}
+
+.member-info p {
+    color: #ccc;
+    font-size: 12px;
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+}
+
+.member-info span {
+    color: #ff1a1a;
+    font-weight: 600;
+}
+
+.member-role {
+    color: #ff1a1a !important;
+    font-size: 13px !important;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 8px !important;
+}
+
+/* ALL MEMBERS BUTTON */
+
+.all-members-btn {
+    display: block;
+    margin: 45px auto 25px;
+    padding: 15px 45px;
+    background: #ff1a1a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+    font-family: inherit;
+}
+
+.all-members-btn:hover {
+    background: #b90000;
+    box-shadow: 0 0 20px rgba(255,26,26,.4);
+}
+
+.all-members {
+    display: none;
+    margin-top: 25px;
+}
+
+.all-members.show {
+    display: block;
+}
+
+.member-heading {
+    text-align: center;
+    color: #ff1a1a;
+    font-family: 'Orbitron',sans-serif;
+    margin: 35px 0 25px;
+}
+
+/* COURSES */
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(270px,1fr));
+    gap: 25px;
+}
+
+.course-card {
+    background: #120505;
+    border: 1px solid #2a1515;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.course-header {
+    background: linear-gradient(135deg,#1a0000,#3d0000);
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #ff1a1a;
+}
+
+.course-header h3 {
+    font-family: 'Orbitron',sans-serif;
+    font-size: 22px;
+}
+
+.price {
+    color: #ff1a1a;
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.course-body {
+    padding: 25px;
+}
+
+.course-body ul {
+    list-style: none;
+    margin-bottom: 22px;
+}
+
+.course-body li {
+    padding: 8px 0;
+    color: #ccc;
+    border-bottom: 1px solid #221111;
+    font-size: 14px;
+}
+
+.course-body li::before {
+    content: "✓ ";
+    color: #ff1a1a;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(170px,1fr));
+    gap: 18px;
+    margin-bottom: 45px;
+}
+
+.stat-box {
+    background: #120505;
+    border: 1px solid #2a1515;
+    padding: 28px 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stat-box h3 {
+    font-family: 'Orbitron',sans-serif;
+    font-size: 34px;
+    color: #ff1a1a;
+}
+
+.stat-box p {
+    color: #aaa;
+}
+
+.works-box {
+    background: #120505;
+    border: 1px solid #2a1515;
+    padding: 28px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.works-box h3 {
+    color: #ff1a1a;
+    margin-bottom: 18px;
+}
+
+.works-box ul {
+    list-style: none;
+}
+
+.works-box li {
+    padding: 10px 0 10px 22px;
+    border-bottom: 1px solid #221111;
+    color: #ccc;
+}
+
+.works-box li::before {
+    content: "▸ ";
+    color: #ff1a1a;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 18px;
+    text-align: center;
+}
+
+.contact-item {
+    background: #120505;
+    border: 1px solid #2a1515;
+    padding: 28px 15px;
+    border-radius: 12px;
+}
+
+.contact-item .icon {
+    font-size: 30px;
+}
+
+.contact-item h4 {
+    margin: 8px 0;
+}
+
+.contact-item a {
+    color: #ff1a1a;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+footer {
+    background: #080000;
+    border-top: 2px solid #ff1a1a;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.footer-brand {
+    font-family: 'Orbitron',sans-serif;
+    color: #ff1a1a;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+@media(max-width:900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 60px 20px 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .hero-photo {
+        height: 280px;
+    }
+}
+
+@media(max-width:480px) {
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .logo-circle {
+        width: 48px;
+        height: 48px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .team-card {
+        padding: 18px 10px;
+    }
+
+    .member-photo {
+        width: 90px;
+        height: 90px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cyber-bg"></div>
+
+<header>
+<div class="nav-container">
+
+<div class="logo-area">
+    <div class="logo-circle">
+        <img src="logo.jpg" alt="RDCS Logo">
+    </div>
+    <div class="brand-name">RDCS <span>CYBER SECURITY</span></div>
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">হোম</a></li>
+<li><a href="#about">সম্পর্কে</a></li>
+<li><a href="#services">সেবা</a></li>
+<li><a href="#team">টিম</a></li>
+<li><a href="#courses">কোর্স</a></li>
+<li><a href="#success">সাফল্য</a></li>
+<li><a href="#contact">যোগাযোগ</a></li>
+</ul>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>RED <span>CYBER</span><br>SECURITY OFFICIAL</h1>
+
+<p class="hero-tagline">ডিজিটাল দুনিয়ায় আপনার নিরাপত্তার বিশ্বস্ত সহযোগী</p>
+
+<p class="hero-desc">
+Ethical Hacking | Cyber Security | Digital Forensics | Online Protection<br>
+আপনার ডিজিটাল নিরাপত্তা, আমাদের অঙ্গীকার।
+</p>
+
+<a href="#contact" class="btn">যোগাযোগ করুন</a>
+
+</div>
+
+<div class="hero-photo">
+<img src="banner.jpg" alt="RDCS Team Banner">
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">🛡️ RDCS <span>CYBER SECURITY</span></h2>
+<p class="section-sub">অফিশিয়াল পরিচিতি</p>
+
+<div class="about-box">
+
+<p>বর্তমান যুগে ইন্টারনেট আমাদের দৈনন্দিন জীবনের গুরুত্বপূর্ণ অংশ। কিন্তু প্রযুক্তির উন্নতির পাশাপাশি বেড়েছে সাইবার অপরাধ, অনলাইন হয়রানি, অ্যাকাউন্ট হ্যাকিং, প্রতারণা এবং ব্যক্তিগত তথ্যের অপব্যবহার।</p>
+<br>
+
+<p>এসব ডিজিটাল ঝুঁকি সম্পর্কে সচেতনতা তৈরি এবং নিরাপদ অনলাইন পরিবেশ গড়ে তোলার লক্ষ্য নিয়ে কাজ করছে <strong style="color:#ff1a1a;">RED DRAGON CYBER SECURITY</strong>।</p>
+<br>
+
+<p>আমরা নৈতিকতা, অনুমতি এবং আইন মেনে সাইবার নিরাপত্তা ও ডিজিটাল সুরক্ষাসংক্রান্ত সহযোগিতা প্রদান করতে প্রতিশ্রুতিবদ্ধ।</p>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" style="background:rgba(15,0,0,.4);">
+<div class="container">
+
+<h2 class="section-title">🔴 আমাদের <span>কার্যক্রম ও সেবাসমূহ</span></h2>
+<p class="section-sub">আমরা যেসব ক্ষেত্রে সহযোগিতা করি</p>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>১. নারীদের অনলাইন নিরাপত্তা ও হয়রানি প্রতিরোধ</h3>
+<p>সামাজিক যোগাযোগমাধ্যমে নারীদের বিরুদ্ধে অনলাইন হয়রানি, ব্ল্যাকমেইল, ভুয়া আইডি, ব্যক্তিগত ছবি বা তথ্যের অপব্যবহার এবং সাইবার বুলিং প্রতিরোধে সচেতনতা ও প্রয়োজনীয় সহযোগিতা প্রদান।</p>
+</div>
+
+<div class="service-card">
+<h3>২. সাইবার হয়রানি সমাধানে সহযোগিতা</h3>
+<p>অনলাইন হয়রানি, ভুয়া পরিচয় ব্যবহার, প্রতারণামূলক কার্যক্রম এবং ডিজিটাল হুমকির ক্ষেত্রে প্রমাণ সংরক্ষণ, রিপোর্টিং এবং উপযুক্ত কর্তৃপক্ষের কাছে অভিযোগ জানানোর বিষয়ে সহযোগিতা।</p>
+</div>
+
+<div class="service-card">
+<h3>৩. ফেসবুক পেজ ও অ্যাকাউন্ট রিকভারি</h3>
+<p>হ্যাক হওয়া অ্যাকাউন্ট পুনরুদ্ধারে নির্দেশনা, Disabled Account Review, Facebook Page Access সমস্যা এবং আপিল ও রিভিউ প্রক্রিয়ায় সহায়তা।</p>
+</div>
+
+<div class="service-card">
+<h3>৪. ডিজিটাল ফরেনসিক ও সাইবার তদন্ত</h3>
+<p>অনুমোদিত পরিসরে তথ্য ও ডিজিটাল প্রমাণ বিশ্লেষণ, প্রমাণ সংরক্ষণ এবং প্রাথমিক প্রযুক্তিগত মূল্যায়নে সহযোগিতা।</p>
+</div>
+
+<div class="service-card">
+<h3>৫. Ethical Hacking ও Vulnerability Assessment</h3>
+<p>অনুমতি সাপেক্ষে ওয়েবসাইট, অ্যাপ্লিকেশন এবং ডিজিটাল সিস্টেমের নিরাপত্তা দুর্বলতা শনাক্ত করা।</p>
+</div>
+
+<div class="service-card">
+<h3>৬. Cyber Security Awareness</h3>
+<p>অনলাইন প্রতারণা, ফিশিং, ভুয়া লিংক, পাসওয়ার্ড নিরাপত্তা এবং ব্যক্তিগত তথ্য সুরক্ষার বিষয়ে সচেতনতা তৈরি।</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TEAM -->
+
+<section id="team">
+<div class="container">
+
+<h2 class="section-title">আমাদের <span>টিম</span></h2>
+<p class="section-sub">RED DRAGON CYBER SECURITY টিমের সদস্যবৃন্দ</p>
+
+<h3 class="member-heading">★ TOP MANAGEMENT ★</h3>
+
+<div class="team-grid">
+
+<!-- OWNER -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-01.jpg" alt="MD Abdullah"></div>
+<h4>MD ABDULLAH</h4>
+<p class="member-role">OWNER</p>
+<div class="member-info">
+<p><span>নাম :</span> MD ABDULLAH</p>
+<p><span>পদবি :</span> OWNER</p>
+<p><span>ID :</span> 22-34-678-01</p>
+</div>
+</div>
+
+<!-- CEO -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-02.jpg" alt="MD Ashik Islam"></div>
+<h4>MD ASHIK ISLAM</h4>
+<p class="member-role">CEO</p>
+<div class="member-info">
+<p><span>নাম :</span> MD ASHIK ISLAM</p>
+<p><span>পদবি :</span> CEO</p>
+<p><span>ID :</span> 22-34-678-02</p>
+</div>
+</div>
+
+<!-- BOSS -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-03.jpg" alt="Mizanur Fakir"></div>
+<h4>MD MIZANUR FAKIR</h4>
+<p class="member-role">BOSS</p>
+<div class="member-info">
+<p><span>নাম :</span> MD MIZANUR FAKIR</p>
+<p><span>পদবি :</span> BOSS</p>
+<p><span>ID :</span> 22-34-678-03</p>
+</div>
+</div>
+
+<!-- GM -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-04.jpg" alt="Masum Billah"></div>
+<h4>MASUM BILLAH</h4>
+<p class="member-role">GM</p>
+<div class="member-info">
+<p><span>নাম :</span> Masum Billah</p>
+<p><span>পদবি :</span> GM</p>
+<p><span>ID :</span> 22-34-678-04</p>
+</div>
+</div>
+
+<!-- DIP -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-14.jpg" alt="Dip Chowdhury"></div>
+<h4>DIP CHOWDHURY</h4>
+<p class="member-role">OWNER (ETHICAL)</p>
+<div class="member-info">
+<p><span>নাম :</span> DIP CHOWDHURY</p>
+<p><span>পদবি :</span> OWNER (ETHICAL)</p>
+<p><span>ID :</span> 22-34-678-14</p>
+</div>
+</div>
+
+<!-- D CEO -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-05.jpg" alt="Abu Said Srabon"></div>
+<h4>ABU SAID SRABON</h4>
+<p class="member-role">D.CEO</p>
+<div class="member-info">
+<p><span>নাম :</span> Abu Said Srabon</p>
+<p><span>পদবি :</span> D.CEO</p>
+<p><span>ID :</span> 22-34-678-05</p>
+</div>
+</div>
+
+<!-- L CEO -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-07.jpg" alt="Ayat Chowdhury"></div>
+<h4>MST. AYAT CHOWDHURY</h4>
+<p class="member-role">L.CEO</p>
+<div class="member-info">
+<p><span>নাম :</span> MST. AYAT CHOWDHURY</p>
+<p><span>পদবি :</span> L.CEO</p>
+<p><span>ID :</span> 22-34-678-07</p>
+</div>
+</div>
+
+<!-- CO FOUNDER -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-08.jpg" alt="Naime Chowdhury"></div>
+<h4>NAIME CHOWDHURY</h4>
+<p class="member-role">CO.FOUNDER</p>
+<div class="member-info">
+<p><span>নাম :</span> NAIME CHOWDHURY</p>
+<p><span>পদবি :</span> CO.FOUNDER</p>
+<p><span>ID :</span> 22-34-678-08</p>
+</div>
+</div>
+
+</div>
+
+<!-- ALL MEMBERS BUTTON -->
+
+<button class="all-members-btn" onclick="toggleMembers()" id="memberBtn">
+☰ ALL MEMBERS
+</button>
+
+<div class="all-members" id="allMembers">
+
+<h3 class="member-heading">★ ADMINISTRATION & TEAM MEMBERS ★</h3>
+
+<div class="team-grid">
+
+<!-- DMD -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-09.jpg" alt="Ariyan Hasan"></div>
+<h4>MD ARIYAN HASAN</h4>
+<p class="member-role">DMD</p>
+<div class="member-info">
+<p><span>নাম :</span> MD ARIYAN HASAN</p>
+<p><span>পদবি :</span> DMD</p>
+<p><span>ID :</span> 22-34-678-09</p>
+</div>
+</div>
+
+<!-- ADMIN -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-10.jpg" alt="Mohammed Sabbir"></div>
+<h4>MOHAMMED SABBIR</h4>
+<p class="member-role">ADMIN</p>
+<div class="member-info">
+<p><span>নাম :</span> Mohammed Sabbir</p>
+<p><span>পদবি :</span> ADMIN</p>
+<p><span>ID :</span> 22-34-678-10</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-11.jpg" alt="Jisan Khan"></div>
+<h4>JISAN KHAN</h4>
+<p class="member-role">ADMIN</p>
+<div class="member-info">
+<p><span>নাম :</span> Jisan Khan</p>
+<p><span>পদবি :</span> ADMIN</p>
+<p><span>ID :</span> 22-34-678-11</p>
+</div>
+</div>
+
+<!-- TRAINER -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-12.jpg" alt="Alion Chakma"></div>
+<h4>ALION CHAKMA</h4>
+<p class="member-role">TRAINER</p>
+<div class="member-info">
+<p><span>নাম :</span> Alion Chakma</p>
+<p><span>পদবি :</span> TRAINER</p>
+<p><span>ID :</span> 22-34-678-12</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-32.jpg" alt="Tanvir Hossain"></div>
+<h4>MOHAMMED TANVIR HOSSAIN</h4>
+<p class="member-role">A.TRAINER</p>
+<div class="member-info">
+<p><span>নাম :</span> MOHAMMED TANVIR HOSSAIN</p>
+<p><span>পদবি :</span> A.TRAINER</p>
+<p><span>ID :</span> 22-34-678-32</p>
+</div>
+</div>
+
+<!-- JUNIOR ADMIN -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-15.jpg" alt="Hamin Intasar Tamim"></div>
+<h4>MD HAMIN INTASAR TAMIM</h4>
+<p class="member-role">J.ADMIN</p>
+<div class="member-info">
+<p><span>নাম :</span> MD HAMIN INTASAR TAMIM</p>
+<p><span>পদবি :</span> J.ADMIN</p>
+<p><span>ID :</span> 22-34-678-15</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-16.jpg" alt="Ali Rubaiyat"></div>
+<h4>ALI RUBAIYAT</h4>
+<p class="member-role">J.ADMIN</p>
+<div class="member-info">
+<p><span>নাম :</span> Ali Rubaiyat</p>
+<p><span>পদবি :</span> J.ADMIN</p>
+<p><span>ID :</span> 22-34-678-16</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-17.jpg" alt="Jakariya Hosen Noyon"></div>
+<h4>JAKARIYA HOSEN NOYON</h4>
+<p class="member-role">J.ADMIN</p>
+<div class="member-info">
+<p><span>নাম :</span> Jakariya Hosen noyon</p>
+<p><span>পদবি :</span> J.ADMIN</p>
+<p><span>ID :</span> 22-34-678-17</p>
+</div>
+</div>
+
+<!-- AGENTS -->
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-18.jpg" alt="Babu Ahmed"></div>
+<h4>BABU AHMED</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Babu Ahmed</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-18</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-19.jpg" alt="Utsha Hassan"></div>
+<h4>UTSHA HASSAN</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> UTSHA HASSAN</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-19</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-20.jpg" alt="Riyaj Chowdhury"></div>
+<h4>MD RIYAJ CHOWDHURY</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> MD Riyaj Chowdhury</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-20</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-21.jpg" alt="Mahedi Hassan"></div>
+<h4>MAHEDI HASSAN</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> MAHEDI HASSAN</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-21</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-22.jpg" alt="Nayem Islam"></div>
+<h4>NAYEM ISLAM</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Nayem Islam</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-22</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-23.jpg" alt="Sudipto Roy"></div>
+<h4>SUDIPTO ROY</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Sudipto Roy</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-23</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-24.jpg" alt="Aiman Saad"></div>
+<h4>AIMAN SAAD</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Aiman Saad</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-24</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-25.jpg" alt="Mahbub Hossain"></div>
+<h4>MAHBUB HOSSAIN</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Mahbub Hossain</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-25</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-26.jpg" alt="Muktadiruzzaman Rabbi"></div>
+<h4>MD MUKTADIRUZZAMAN RABBI</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Md Muktadiruzzaman Rabbi</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-26</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-31.jpg" alt="Jasimaddan Sekh"></div>
+<h4>JASIMADDAN SEKH</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> JASIMADDAN SEKH</p>
+<p><span>পদবি :</span> AGENT</p>
+<p><span>ID :</span> 22-34-678-31</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-27.jpg" alt="Hossen Tanvir"></div>
+<h4>HOSSEN TANVIR</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Hossen Tanvir</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-27</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-33.jpg" alt="Ekramul Islam"></div>
+<h4>EKRAMUL ISLAM</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> Ekramul Islam</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-33</p>
+</div>
+</div>
+
+<div class="team-card">
+<div class="member-photo"><img src="22-34-678-28.jpg" alt="Soikat Islam Sujon"></div>
+<h4>SOIKAT ISLAM SUJON</h4>
+<p class="member-role">AGENT</p>
+<div class="member-info">
+<p><span>নাম :</span> SOIKAT ISLAM SUJON</p>
+<p><span>পদবি :</span> Agent</p>
+<p><span>ID :</span> 22-34-678-28</p>
+</div>
+</div>
+
+<!-- ETHICAL -->
+
+<div class="team-card">
+<div class="member-photo"><img src="somrat.jpg" alt="Somrat Hossain"></div>
+<h4>SOMRAT HOSSAIN</h4>
+<p class="member-role">ETHICAL</p>
+<div class="member-info">
+<p><span>নাম :</span> Somrat Hossain</p>
+<p><span>পদবি :</span> Ethical</p>
+<p><span>ID :</span> Not Provided</p>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<script>
+function toggleMembers() {
+    const members = document.getElementById("allMembers");
+    const button = document.getElementById("memberBtn");
+
+    members.classList.toggle("show");
+
+    if (members.classList.contains("show")) {
+        button.innerHTML = "✖ HIDE MEMBERS";
+    } else {
+        button.innerHTML = "☰ ALL MEMBERS";
+    }
+}
+</script>
+
+<!-- COURSES -->
+
+<section id="courses" style="background:rgba(15,0,0,.4);">
+<div class="container">
+
+<h2 class="section-title">আমাদের <span>কোর্সসমূহ</span></h2>
+<p class="section-sub">Basic | VIP | Premium</p>
+
+<div class="courses-grid">
+
+<div class="course-card">
+<div class="course-header">
+<h3>BASIC</h3>
+<div class="price">৳ XXXX</div>
+</div>
+<div class="course-body">
+<ul>
+<li>সাইবার সিকিউরিটি বেসিক</li>
+<li>পাসওয়ার্ড ও অ্যাকাউন্ট সুরক্ষা</li>
+<li>ফিশিং ও প্রতারণা চিনতে শেখা</li>
+<li>লাইভ সাপোর্ট</li>
+</ul>
+<a href="#contact" class="btn">এখনই যোগ দিন</a>
+</div>
+</div>
+
+<div class="course-card">
+<div class="course-header" style="background:linear-gradient(135deg,#2a0000,#5a0000);">
+<h3>VIP</h3>
+<div class="price">৳ XXXX</div>
+</div>
+<div class="course-body">
+<ul>
+<li>Basic এর সব কিছু</li>
+<li>অ্যাডভান্সড প্রটেকশন টেকনিক</li>
+<li>অ্যাকাউন্ট রিকভারি গাইড</li>
+<li>প্রায়োরিটি সাপোর্ট</li>
+<li>লাইভ ক্লাস</li>
+</ul>
+<a href="#contact" class="btn">এখনই যোগ দিন</a>
+</div>
+</div>
+
+<div class="course-card">
+<div class="course-header" style="background:linear-gradient(135deg,#3d0000,#7a0000);">
+<h3>PREMIUM</h3>
+<div class="price">৳ XXXX</div>
+</div>
+<div class="course-body">
+<ul>
+<li>VIP এর সব কিছু</li>
+<li>Ethical Hacking বেসিক</li>
+<li>ডিজিটাল ফরেনসিক পরিচিতি</li>
+<li>১-টু-১ মেন্টরশিপ</li>
+<li>লাইফটাইম সাপোর্ট</li>
+</ul>
+<a href="#contact" class="btn">এখনই যোগ দিন</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SUCCESS -->
+
+<section id="success">
+<div class="container">
+
+<h2 class="section-title">১ বছরের <span>সাফল্য</span></h2>
+<p class="section-sub">আমাদের অর্জন ও কাজ</p>
+
+<div class="stats">
+
+<div class="stat-box">
+<h3>500+</h3>
+<p>সফল কেস সলভ</p>
+</div>
+
+<div class="stat-box">
+<h3>300+</h3>
+<p>অ্যাকাউন্ট রিকভারি</p>
+</div>
+
+<div class="stat-box">
+<h3>200+</h3>
+<p>হয়রানি কেস সলভ</p>
+</div>
+
+<div class="stat-box">
+<h3>1000+</h3>
+<p>সচেতন মানুষ</p>
+</div>
+
+</div>
+
+<div class="works-box">
+<h3>আমাদের ১ বছরে করা কিছু কাজ</h3>
+<ul>
+<li>নারীদের বিরুদ্ধে অনলাইন হয়রানি ও ব্ল্যাকমেইল কেস সলভ</li>
+<li>হ্যাক হওয়া ফেসবুক অ্যাকাউন্ট ও পেজ পুনরুদ্ধার</li>
+<li>ভুয়া আইডি ও প্রতারণামূলক অ্যাকাউন্ট রিপোর্ট ও অ্যাকশন</li>
+<li>ডিজিটাল প্রমাণ সংরক্ষণ ও কর্তৃপক্ষের কাছে সহায়তা</li>
+<li>সাইবার সচেতনতা ক্যাম্পেইন পরিচালনা</li>
+<li>বিভিন্ন শিক্ষার্থী ও পেশাজীবীদের সুরক্ষা প্রশিক্ষণ</li>
+</ul>
+</div>
+
+<div class="works-box">
+<h3>দক্ষ CEOদের করা হয়রানি কেস সলভ</h3>
+<ul>
+<li>দীর্ঘদিন ধরে চলা অনলাইন হয়রানি ও ব্ল্যাকমেইল কেসে সহযোগিতা</li>
+<li>ভুয়া পরিচয় ব্যবহার করে প্রতারণার শিকারদের সহযোগিতা</li>
+<li>সামাজিক যোগাযোগমাধ্যমে নারীর সম্মানহানির ঘটনায় সহায়তা</li>
+<li>ডিজিটাল প্রমাণ সংরক্ষণ ও আইনগত সহায়তা</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" style="background:rgba(15,0,0,.4);">
+<div class="container">
+
+<h2 class="section-title">আমাদের সাথে <span>যোগাযোগ</span></h2>
+<p class="section-sub">হোয়াটসঅ্যাপ • ফেসবুক • টিকটক • টেলিগ্রাম • ইউটিউব</p>
+
+<div class="contact-grid">
+
+<div class="contact-item">
+<div class="icon">💬</div>
+<h4>WhatsApp</h4>
+<a href="#">+8801XXXXXXXXX</a>
+</div>
+
+<div class="contact-item">
+<div class="icon">📘</div>
+<h4>Facebook</h4>
+<a href="#">fb.com/yourpage</a>
+</div>
+
+<div class="contact-item">
+<div class="icon">🎵</div>
+<h4>TikTok</h4>
+<a href="#">@yourtiktok</a>
+</div>
+
+<div class="contact-item">
+<div class="icon">✈️</div>
+<h4>Telegram</h4>
+<a href="#">t.me/yourchannel</a>
+</div>
+
+<div class="contact-item">
+<div class="icon">▶️</div>
+<h4>YouTube</h4>
+<a href="#">youtube.com/@yourchannel</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="footer-brand">RDCS CYBER SECURITY OFFICIAL</div>
+<p>Protecting People. Promoting Digital Safety.</p>
+<p>🔴 সচেতন থাকুন, নিরাপদ থাকুন।</p>
+<p style="margin-top:15px;font-size:13px;">
+© 2025 RDCS CYBER SECURITY OFFICIAL. All Rights Reserved.
+</p>
+</footer>
+
+</body>
+</html>
